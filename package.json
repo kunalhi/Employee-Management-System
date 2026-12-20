@@ -10,7 +10,7 @@
     "dev" : "npm run build && npm run start"
   },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "typescript": "^7.1.2"
   }
